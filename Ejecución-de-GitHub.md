@@ -1,0 +1,1 @@
+Para iniciar GitHub Desktop por un repositorio concreto, escriba github seguido de la ruta al repositorio. También puede cambiar a la ruta de acceso del repositorio y, después, escribir github . para abrir ese repositorio.
